@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ai-resume-analyzer
+    env: python
+    buildCommand: "./build.sh"
+    startCommand: "gunicorn resume_analyzer.wsgi:application"
